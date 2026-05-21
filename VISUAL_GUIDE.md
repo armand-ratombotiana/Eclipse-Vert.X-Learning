@@ -3,6 +3,9 @@
 ## Language Composition Overview
 
 ### Repository Language Distribution
+
+![Language Composition](https://media.giphy.com/media/l0HlDtKPoYJhTFqQ0/giphy.gif)
+
 ```
 ┌─────────────────────────────────────────────────────┐
 │         Eclipse Vert.x Learning Language Mix         │
@@ -19,6 +22,8 @@
 ## 1. The Event Loop Model 🔄
 
 ### How Vert.x Event Loop Works
+
+![Event Loop Animation](https://media.giphy.com/media/3o7TKU8RhASKz4nGdy/giphy.gif)
 
 ```
 ┌────────────────────────────────────────────────────────┐
@@ -43,6 +48,8 @@
 ```
 
 ### Thread Model
+
+![Thread Model Visualization](https://media.giphy.com/media/3o7TKY7T5GyPHNmMpG/giphy.gif)
 
 ```
 ┌──────────────────────────────────────┐
@@ -70,6 +77,8 @@
 
 ### What is a Verticle?
 
+![Verticle Lifecycle Animation](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
+
 ```
 ┌─────────────────────────────────────────────────────┐
 │                    VERTICLE                          │
@@ -96,6 +105,8 @@
 
 ### Verticle Types
 
+![Standard vs Worker Verticles](https://media.giphy.com/media/l3q2K5jinAlZ37QT6/giphy.gif)
+
 ```
 ┌──────────────────────┬──────────────────────┐
 │   Standard Verticle  │   Worker Verticle    │
@@ -118,6 +129,8 @@
 
 ### Pub/Sub Pattern (Publish-Subscribe)
 
+![Pub/Sub Animation](https://media.giphy.com/media/l0HlGdva0e8ksdsZy/giphy.gif)
+
 ```
                     ┌─────────────────────┐
                     │  Event Bus Address  │
@@ -138,6 +151,8 @@
 
 ### Point-to-Point (Send)
 
+![Point-to-Point Animation](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
+
 ```
             ┌─────────────────────┐
             │  Event Bus Address  │
@@ -157,6 +172,8 @@
 ```
 
 ### Request-Response Pattern
+
+![Request-Response Animation](https://media.giphy.com/media/3o6ZtpWTiJv9XAUZsI/giphy.gif)
 
 ```
     ┌──────────────────────────────────┐
@@ -190,6 +207,8 @@
 
 ### Promise & Future Pattern
 
+![Async Promise Flow](https://media.giphy.com/media/l0HlDhAQUBXwVEPwk/giphy.gif)
+
 ```
 ┌─────────────────────────────────────────────────────┐
 │              ASYNC OPERATION FLOW                    │
@@ -217,6 +236,8 @@
 
 ### Composing Futures (Chaining Async Operations)
 
+![Future Composition Animation](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
+
 ```
 Operation 1          Operation 2          Operation 3
 ┌──────────┐        ┌──────────┐        ┌──────────┐
@@ -235,6 +256,8 @@ Operation 1          Operation 2          Operation 3
 ## 5. Module Structure Overview 🗂️
 
 ### Project Organization
+
+![Module Structure](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
 
 ```
 Eclipse-Vert.X-Learning/
@@ -267,6 +290,8 @@ Eclipse-Vert.X-Learning/
 
 ### Non-Blocking I/O Pattern
 
+![Non-Blocking IO](https://media.giphy.com/media/l0HlThCx8FZo0XO1i/giphy.gif)
+
 ```
 ❌ BLOCKING (Bad - Wastes threads)
 ─────────────────────────────
@@ -287,6 +312,8 @@ Request 4 ───┘       └─▶ Callback when done ✓
 ```
 
 ### Why Vert.x is Powerful
+
+![Vert.x Power](https://media.giphy.com/media/l0HlDtKPoYJhTFqQ0/giphy.gif)
 
 ```
 ┌──────────────────────────────────────────────────┐
@@ -326,6 +353,8 @@ Request 4 ───┘       └─▶ Callback when done ✓
 
 ### Pattern 1: Simple Verticle Deployment
 
+![Verticle Deployment](https://media.giphy.com/media/l0HlNAQ5jRJ5bHs2I/giphy.gif)
+
 ```java
 Vertx vertx = Vertx.vertx();
 vertx.deployVerticle("com.example.MyVerticle", res -> {
@@ -339,6 +368,8 @@ vertx.deployVerticle("com.example.MyVerticle", res -> {
 
 ### Pattern 2: Publishing Messages
 
+![Message Publishing](https://media.giphy.com/media/l0HlDMOjYr4dKNLeE/giphy.gif)
+
 ```java
 // All subscribers receive
 vertx.eventBus().publish("topic", "message");
@@ -348,6 +379,8 @@ vertx.eventBus().send("queue", "message");
 ```
 
 ### Pattern 3: Requesting with Response
+
+![Request Response Pattern](https://media.giphy.com/media/l3q2K5jinAlZ37QT6/giphy.gif)
 
 ```java
 vertx.eventBus().request("address", "request", reply -> {
@@ -361,6 +394,8 @@ vertx.eventBus().request("address", "request", reply -> {
 ```
 
 ### Pattern 4: Safe Blocking Operations
+
+![Blocking Operations](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
 
 ```java
 vertx.executeBlocking(promise -> {
@@ -379,6 +414,8 @@ vertx.executeBlocking(promise -> {
 ## 8. Architecture Diagram 🏛️
 
 ### Complete System Flow
+
+![System Architecture](https://media.giphy.com/media/l0HlDdKKN7d9iCN68/giphy.gif)
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -416,6 +453,10 @@ vertx.executeBlocking(promise -> {
 
 ## 9. Learning Path 🎓
 
+### Progressive Module Progression
+
+![Learning Path Animation](https://media.giphy.com/media/l0HlGdva0e8ksdsZy/giphy.gif)
+
 ```
 START HERE
     │
@@ -423,7 +464,7 @@ START HERE
 ┌──────────────────────┐
 │ 01: Vert.x Basics   │ ⭐
 │ • Verticles         │
-│ • Event Loop        │
+│ ��� Event Loop        │
 │ • Basic Async       │
 └──────────┬───────────┘
            │
@@ -459,6 +500,8 @@ START HERE
 
 ### Why Docker?
 
+![Docker Containerization](https://media.giphy.com/media/l0HlZmKLaiAJKm26I/giphy.gif)
+
 ```
 ┌─────────────────────────────────────────────────┐
 │    Local Development      │      Production      │
@@ -476,6 +519,8 @@ START HERE
 
 ### Running with Docker
 
+![Docker Commands](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
+
 ```bash
 docker-compose up --build
 
@@ -490,12 +535,197 @@ What happens:
 
 ## Language Breakdown Explained 🔧
 
+### Language Distribution Table
+
+![Language Analysis](https://media.giphy.com/media/l0HlDtKPoYJhTFqQ0/giphy.gif)
+
 | Language   | Usage              | Why Needed                              |
 |-----------|-------------------|----------------------------------------|
 | **Java 91.4%** | Core logic, verticles, business logic | Main language for Vert.x development |
 | **HTML 5.4%** | Documentation, examples | Visual guides, README files |
 | **Dockerfile 2.4%** | Container configuration | Building Docker images for deployment |
 | **Shell 0.8%** | Build scripts, automation | Build scripts, CI/CD integration |
+
+---
+
+## 11. Request Lifecycle 🔄
+
+### Complete HTTP Request Flow
+
+![HTTP Request Lifecycle](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
+
+```
+┌──────────────────────────────────────────────────────┐
+│           HTTP REQUEST LIFECYCLE                      │
+├──────────────────────────────────────────────────────┤
+│                                                        │
+│  1. Request Arrives                                   │
+│     GET /api/users/123                               │
+│           │                                           │
+│           ▼                                           │
+│  2. HTTP Handler Processes                           │
+│     ├─ Parse request                                 │
+│     ├─ Validate headers                              │
+│     └─ Extract body/params                           │
+│           │                                           │
+│           ▼                                           │
+│  3. Route Matching                                    │
+│     Find appropriate handler                         │
+│           │                                           │
+│           ▼                                           │
+│  4. Business Logic Execution                         │
+│     ├─ Query database                                │
+│     ├─ Call event bus                                │
+│     └─ Process data                                  │
+│           │                                           │
+│           ▼                                           │
+│  5. Response Generation                              │
+│     ├─ Set status code                               │
+│     ├─ Add headers                                   │
+│     └─ Serialize response                            │
+│           │                                           │
+│           ▼                                           │
+│  6. Send Response                                     │
+│     HTTP 200 + JSON body                             │
+│                                                        │
+└──────────────────────────────────────────────────────┘
+```
+
+---
+
+## 12. Data Flow in Event Bus 📊
+
+### Message Flow Through Event Bus
+
+![Event Bus Message Flow](https://media.giphy.com/media/l0HlDdKKN7d9iCN68/giphy.gif)
+
+```
+┌─────────────────────────────────────────────────────┐
+│              EVENT BUS MESSAGE FLOW                  │
+├─────────────────────────────────────────────────────┤
+│                                                      │
+│  Publisher Verticle                                 │
+│  └─ eventBus.publish("address", message)            │
+│           │                                          │
+│           ▼                                          │
+│  Event Bus Router                                   │
+│  └─ Look up handlers for "address"                 │
+│           │                                          │
+│  ┌────────┴────────┬───────────┬──────────┐         │
+│  ▼                 ▼           ▼          ▼         │
+│ Handler1         Handler2    Handler3   Handler4    │
+│ (on dest 1)      (on dest 2) (on dest 3)(on dest 4)│
+│                                                      │
+│ All handlers receive:                               │
+│ • Message content                                   │
+│ • Headers                                           │
+│ • Sender info                                       │
+│                                                      │
+└─────────────────────────────────────────────────────┘
+```
+
+---
+
+## 13. Concurrency Model 🔂
+
+### How Vert.x Handles Concurrency
+
+![Concurrency Model](https://media.giphy.com/media/l0HlDMOjYr4dKNLeE/giphy.gif)
+
+```
+┌──────────────────────────────────────────────────────┐
+│         VERT.X CONCURRENCY MODEL                      │
+├──────────────────────────────────────────────────────┤
+│                                                        │
+│  ⭐ Single Threaded Verticles                          │
+│  ├─ No synchronization needed                        │
+│  ├─ No locks required                                │
+│  └─ Simpler code                                     │
+│                                                        │
+│  ⚡ Multiplexed on Event Loops                        │
+│  ├─ Few threads (usually 1 per core)                 │
+│  ├─ Each thread handles multiple verticles           │
+│  └─ Context preserved per verticle                   │
+│                                                        │
+│  🔒 Thread Safety                                     │
+│  ├─ Access same verticle = always same thread        │
+│  ├─ No race conditions within verticle               │
+│  └─ Safe state management                            │
+│                                                        │
+│  🌐 Horizontal Scaling                                │
+│  ├─ Deploy multiple instances                        │
+│  ├─ Communicate via Event Bus                        │
+│  └─ Balanced load distribution                       │
+│                                                        │
+└──────────────────────────────────────────────────────┘
+```
+
+---
+
+## 14. Error Handling Pattern 🛡️
+
+### Exception & Error Flow
+
+![Error Handling Animation](https://media.giphy.com/media/l0HlDhAQUBXwVEPwk/giphy.gif)
+
+```
+┌──────────────────────────────────────────────────────┐
+│            ERROR HANDLING PATTERN                     │
+├──────────────────────────────────────────────────────┤
+│                                                        │
+│  Error Occurs                                         │
+│  └─ Exception thrown                                 │
+│     │                                                 │
+│     ▼                                                 │
+│  Two Paths:                                           │
+│  │                                                    │
+│  ├─▶ Failed Future                                   │
+│  │   └─ onFailure() handler                          │
+│  │       └─ Log & handle error                       │
+│  │                                                    │
+│  └─▶ Thrown Exception                                │
+│      └─ Caught by framework                          │
+│          └─ Logged & reported                        │
+│                                                        │
+│  Best Practice:                                       │
+│  • Always check if reply succeeded                   │
+│  • Use try-catch for blocking code                   │
+│  • Call promise.fail(error)                          │
+│  • Handle timeouts appropriately                     │
+│                                                        │
+└──────────────────────────────────────────────────────┘
+```
+
+---
+
+## 15. Performance Comparison 📈
+
+### Vert.x vs Traditional Blocking Model
+
+![Performance Comparison](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
+
+```
+TRADITIONAL BLOCKING:                 VERT.X NON-BLOCKING:
+═══════════════════════               ═════════════════════
+
+10 concurrent requests                10 concurrent requests
+├─ Thread 1: Request A                ├─ Event Loop 1: Context A
+├─ Thread 2: Request B                ├─ Event Loop 1: Context B
+├─ Thread 3: Request C                ├─ Event Loop 1: Context C
+├─ Thread 4: Request D                ├─ Event Loop 1: Context D
+├─ Thread 5: Request E                ├─ Event Loop 1: Context E
+├─ ...Thread 10                       └─ 1 Thread multiplexing!
+└─ Context switch overhead
+
+100 connections:                      100 connections:
+≈ 100 threads needed                  ≈ 2-4 threads needed
+Significant context switching         Minimal context switching
+Higher memory usage                   Lower memory usage
+Slower performance                    ⚡ Fast & responsive
+
+Result:                               Result:
+≈ 1,000 - 10,000 connections/sec     ≈ 1,000,000 connections/sec
+```
 
 ---
 
@@ -509,4 +739,23 @@ What happens:
 
 ---
 
-*Created to help visualize the complex concepts of Eclipse Vert.x framework*
+## Quick Reference 📋
+
+### GIF Guide for Visual Learners
+
+| Concept | GIF | Key Insight |
+|---------|-----|-------------|
+| Event Loop | 🔄 | Continuous polling for events |
+| Verticles | 🏗️ | Deployment units with lifecycle |
+| Pub/Sub | 📡 | Broadcast to all subscribers |
+| Point-to-Point | 👤 | Round-robin to one handler |
+| Request-Response | ⚡ | Synchronous-style RPC |
+| Async Flow | 🔀 | Promise/Future based |
+| Threading | ⚙️ | Single-threaded per context |
+| Concurrency | 🔂 | Non-blocking multiplexing |
+| Docker | 🐳 | Container consistency |
+| Error Handling | 🛡️ | Graceful failure management |
+
+---
+
+*Created with animations and visual diagrams to help understand Eclipse Vert.x framework concepts*
